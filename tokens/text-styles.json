@@ -10,7 +10,7 @@
       }
     },
     "display-lg-size": {
-      "$value": "64px",
+      "$value": "{font.size-64}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -19,7 +19,7 @@
       }
     },
     "display-lg-line": {
-      "$value": "72px",
+      "$value": "{line.height-64}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -28,7 +28,7 @@
       }
     },
     "display-lg-weight": {
-      "$value": "700",
+      "$value": "{font.weight-bold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -37,7 +37,7 @@
       }
     },
     "display-lg-tracking": {
-      "$value": "-2px",
+      "$value": "{letter.spacing-neg-2}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -54,7 +54,7 @@
       }
     },
     "display-md-size": {
-      "$value": "56px",
+      "$value": "{font.size-56}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -63,7 +63,7 @@
       }
     },
     "display-md-line": {
-      "$value": "64px",
+      "$value": "{line.height-56}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -72,7 +72,7 @@
       }
     },
     "display-md-weight": {
-      "$value": "600",
+      "$value": "{font.weight-semibold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -81,7 +81,7 @@
       }
     },
     "display-md-tracking": {
-      "$value": "-2px",
+      "$value": "{letter.spacing-neg-2}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -98,7 +98,7 @@
       }
     },
     "display-sm-size": {
-      "$value": "48px",
+      "$value": "{font.size-48}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -107,7 +107,7 @@
       }
     },
     "display-sm-line": {
-      "$value": "56px",
+      "$value": "{line.height-48}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -116,7 +116,7 @@
       }
     },
     "display-sm-weight": {
-      "$value": "600",
+      "$value": "{font.weight-semibold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -125,7 +125,7 @@
       }
     },
     "display-sm-tracking": {
-      "$value": "-1px",
+      "$value": "{letter.spacing-neg-1}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -142,7 +142,7 @@
       }
     },
     "title-lg-size": {
-      "$value": "40px",
+      "$value": "{font.size-40}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -151,7 +151,7 @@
       }
     },
     "title-lg-line": {
-      "$value": "48px",
+      "$value": "{line.height-40}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -160,7 +160,7 @@
       }
     },
     "title-lg-weight": {
-      "$value": "600",
+      "$value": "{font.weight-semibold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -169,7 +169,7 @@
       }
     },
     "title-lg-tracking": {
-      "$value": "-1px",
+      "$value": "{letter.spacing-neg-1}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -186,7 +186,7 @@
       }
     },
     "title-md-size": {
-      "$value": "32px",
+      "$value": "{font.size-32}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -195,7 +195,7 @@
       }
     },
     "title-md-line": {
-      "$value": "40px",
+      "$value": "{line.height-32}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -204,7 +204,7 @@
       }
     },
     "title-md-weight": {
-      "$value": "600",
+      "$value": "{font.weight-semibold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -213,7 +213,7 @@
       }
     },
     "title-md-tracking": {
-      "$value": "-1px",
+      "$value": "{letter.spacing-neg-1}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -230,7 +230,7 @@
       }
     },
     "title-sm-size": {
-      "$value": "28px",
+      "$value": "{font.size-28}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -239,7 +239,7 @@
       }
     },
     "title-sm-line": {
-      "$value": "36px",
+      "$value": "{line.height-28}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -248,7 +248,7 @@
       }
     },
     "title-sm-weight": {
-      "$value": "600",
+      "$value": "{font.weight-semibold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -257,7 +257,7 @@
       }
     },
     "title-sm-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -274,7 +274,7 @@
       }
     },
     "body-lg-size": {
-      "$value": "18px",
+      "$value": "{font.size-18}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -283,7 +283,7 @@
       }
     },
     "body-lg-line": {
-      "$value": "26px",
+      "$value": "{line.height-18}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -292,7 +292,7 @@
       }
     },
     "body-lg-weight": {
-      "$value": "400",
+      "$value": "{font.weight-regular}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -301,7 +301,7 @@
       }
     },
     "body-lg-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -318,7 +318,7 @@
       }
     },
     "body-md-size": {
-      "$value": "16px",
+      "$value": "{font.size-16}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -327,7 +327,7 @@
       }
     },
     "body-md-line": {
-      "$value": "24px",
+      "$value": "{line.height-16}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -336,7 +336,7 @@
       }
     },
     "body-md-weight": {
-      "$value": "400",
+      "$value": "{font.weight-regular}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -345,7 +345,7 @@
       }
     },
     "body-md-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -362,7 +362,7 @@
       }
     },
     "body-sm-size": {
-      "$value": "14px",
+      "$value": "{font.size-14}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -371,7 +371,7 @@
       }
     },
     "body-sm-line": {
-      "$value": "20px",
+      "$value": "{line.height-14}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -380,7 +380,7 @@
       }
     },
     "body-sm-weight": {
-      "$value": "400",
+      "$value": "{font.weight-regular}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -389,7 +389,7 @@
       }
     },
     "body-sm-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -406,7 +406,7 @@
       }
     },
     "label-lg-size": {
-      "$value": "16px",
+      "$value": "{font.size-16}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -415,7 +415,7 @@
       }
     },
     "label-lg-line": {
-      "$value": "24px",
+      "$value": "{line.height-16}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -424,7 +424,7 @@
       }
     },
     "label-lg-weight": {
-      "$value": "500",
+      "$value": "{font.weight-medium}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -433,7 +433,7 @@
       }
     },
     "label-lg-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -450,7 +450,7 @@
       }
     },
     "label-md-size": {
-      "$value": "14px",
+      "$value": "{font.size-14}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -459,7 +459,7 @@
       }
     },
     "label-md-line": {
-      "$value": "20px",
+      "$value": "{line.height-14}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -468,7 +468,7 @@
       }
     },
     "label-md-weight": {
-      "$value": "500",
+      "$value": "{font.weight-medium}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -477,7 +477,7 @@
       }
     },
     "label-md-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -494,7 +494,7 @@
       }
     },
     "label-sm-size": {
-      "$value": "12px",
+      "$value": "{font.size-12}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -503,7 +503,7 @@
       }
     },
     "label-sm-line": {
-      "$value": "16px",
+      "$value": "{line.height-12}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -512,7 +512,7 @@
       }
     },
     "label-sm-weight": {
-      "$value": "500",
+      "$value": "{font.weight-medium}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -521,7 +521,7 @@
       }
     },
     "label-sm-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -538,7 +538,7 @@
       }
     },
     "caption-lg-size": {
-      "$value": "13px",
+      "$value": "{font.size-13}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -547,7 +547,7 @@
       }
     },
     "caption-lg-line": {
-      "$value": "18px",
+      "$value": "{line.height-13}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -556,7 +556,7 @@
       }
     },
     "caption-lg-weight": {
-      "$value": "400",
+      "$value": "{font.weight-regular}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -565,7 +565,7 @@
       }
     },
     "caption-lg-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -582,7 +582,7 @@
       }
     },
     "caption-md-size": {
-      "$value": "12px",
+      "$value": "{font.size-12}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -591,7 +591,7 @@
       }
     },
     "caption-md-line": {
-      "$value": "16px",
+      "$value": "{line.height-12}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -600,7 +600,7 @@
       }
     },
     "caption-md-weight": {
-      "$value": "400",
+      "$value": "{font.weight-regular}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -609,7 +609,7 @@
       }
     },
     "caption-md-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -626,7 +626,7 @@
       }
     },
     "caption-sm-size": {
-      "$value": "10px",
+      "$value": "{font.size-10}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -635,7 +635,7 @@
       }
     },
     "caption-sm-line": {
-      "$value": "14px",
+      "$value": "{line.height-10}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -644,7 +644,7 @@
       }
     },
     "caption-sm-weight": {
-      "$value": "400",
+      "$value": "{font.weight-regular}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -653,7 +653,7 @@
       }
     },
     "caption-sm-tracking": {
-      "$value": "0px",
+      "$value": "{letter.spacing-0}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -670,7 +670,7 @@
       }
     },
     "hero-lg-size": {
-      "$value": "92px",
+      "$value": "{font.size-92}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -679,7 +679,7 @@
       }
     },
     "hero-lg-line": {
-      "$value": "108px",
+      "$value": "{line.height-92}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -688,7 +688,7 @@
       }
     },
     "hero-lg-weight": {
-      "$value": "700",
+      "$value": "{font.weight-bold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -697,7 +697,7 @@
       }
     },
     "hero-lg-tracking": {
-      "$value": "-4px",
+      "$value": "{letter.spacing-neg-4}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -714,7 +714,7 @@
       }
     },
     "hero-md-size": {
-      "$value": "80px",
+      "$value": "{font.size-80}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -723,7 +723,7 @@
       }
     },
     "hero-md-line": {
-      "$value": "96px",
+      "$value": "{line.height-80}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -732,7 +732,7 @@
       }
     },
     "hero-md-weight": {
-      "$value": "700",
+      "$value": "{font.weight-bold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -741,7 +741,7 @@
       }
     },
     "hero-md-tracking": {
-      "$value": "-4px",
+      "$value": "{letter.spacing-neg-4}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -758,7 +758,7 @@
       }
     },
     "hero-sm-size": {
-      "$value": "72px",
+      "$value": "{font.size-72}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -767,7 +767,7 @@
       }
     },
     "hero-sm-line": {
-      "$value": "80px",
+      "$value": "{line.height-72}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -776,7 +776,7 @@
       }
     },
     "hero-sm-weight": {
-      "$value": "700",
+      "$value": "{font.weight-bold}",
       "$type": "number",
       "$extensions": {
         "css": {
@@ -785,7 +785,7 @@
       }
     },
     "hero-sm-tracking": {
-      "$value": "-2px",
+      "$value": "{letter.spacing-neg-2}",
       "$type": "dimension",
       "$extensions": {
         "css": {

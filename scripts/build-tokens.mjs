@@ -85,14 +85,19 @@ for (const [name, tree] of Object.entries(files)) {
 }
 const count = Object.values(files).reduce((n, f) => n + Object.values(f).reduce((m, g) => m + Object.keys(g).length, 0), 0);
 
+const stale = fs.existsSync(path.join(root, "tokens"))
+  ? fs.readdirSync(path.join(root, "tokens")).filter((f) => f.endsWith(".json") && !out[`tokens/${f}`]) : [];
+
 if (check) {
   let bad = 0;
+  for (const f of stale) { console.error("stale file:", `tokens/${f}`); bad++; }
   for (const [p, text] of Object.entries(out))
     if (!fs.existsSync(path.join(root, p)) || fs.readFileSync(path.join(root, p), "utf8") !== text) { console.error("out of date:", p); bad++; }
   if (bad) { console.error("Run `npm run tokens` and commit tokens/."); process.exit(1); }
   console.log(`tokens/ is up to date (${count} tokens)`);
 } else {
   fs.mkdirSync(path.join(root, "tokens"), { recursive: true });
+  for (const f of stale) { fs.unlinkSync(path.join(root, "tokens", f)); console.log("removed tokens/" + f); }
   for (const [p, text] of Object.entries(out)) { fs.writeFileSync(path.join(root, p), text); console.log("wrote", p); }
   console.log(`${count} tokens in ${Object.keys(out).length} files`);
 }
