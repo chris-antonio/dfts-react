@@ -2,7 +2,7 @@
   "$description": "DFTS tokens: sizes. Generated from styles/tokens.css by scripts/build-tokens.mjs. Do not edit by hand.",
   "size": {
     "icon-xs": {
-      "$value": "12px",
+      "$value": "{dimension.12}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -11,7 +11,7 @@
       }
     },
     "icon-sm": {
-      "$value": "16px",
+      "$value": "{dimension.16}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -20,7 +20,7 @@
       }
     },
     "icon-md": {
-      "$value": "20px",
+      "$value": "{dimension.20}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -29,7 +29,7 @@
       }
     },
     "icon-lg": {
-      "$value": "24px",
+      "$value": "{dimension.24}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -38,7 +38,7 @@
       }
     },
     "icon-xl": {
-      "$value": "32px",
+      "$value": "{dimension.32}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -47,7 +47,7 @@
       }
     },
     "icon-2xl": {
-      "$value": "40px",
+      "$value": "{dimension.40}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -56,7 +56,7 @@
       }
     },
     "icon-3xl": {
-      "$value": "48px",
+      "$value": "{dimension.48}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -65,7 +65,7 @@
       }
     },
     "component-sm": {
-      "$value": "24px",
+      "$value": "{dimension.24}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -74,7 +74,7 @@
       }
     },
     "component-md": {
-      "$value": "32px",
+      "$value": "{dimension.32}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -83,7 +83,7 @@
       }
     },
     "component-lg": {
-      "$value": "40px",
+      "$value": "{dimension.40}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -92,7 +92,7 @@
       }
     },
     "component-xl": {
-      "$value": "48px",
+      "$value": "{dimension.48}",
       "$type": "dimension",
       "$extensions": {
         "css": {
@@ -101,7 +101,7 @@
       }
     },
     "component-2xl": {
-      "$value": "64px",
+      "$value": "{dimension.64}",
       "$type": "dimension",
       "$extensions": {
         "css": {
