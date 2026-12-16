@@ -1,0 +1,32 @@
+{
+  "$description": "DFTS tokens: breakpoints. Generated from styles/tokens.css by scripts/build-tokens.mjs. Do not edit by hand.",
+  "screen": {
+    "mobile": {
+      "$value": "390px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--screen-mobile"
+        }
+      }
+    },
+    "tablet": {
+      "$value": "768px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--screen-tablet"
+        }
+      }
+    },
+    "desktop": {
+      "$value": "1440px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--screen-desktop"
+        }
+      }
+    }
+  }
+}

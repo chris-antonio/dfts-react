@@ -1,0 +1,113 @@
+{
+  "$description": "DFTS tokens: sizes. Generated from styles/tokens.css by scripts/build-tokens.mjs. Do not edit by hand.",
+  "size": {
+    "icon-xs": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-icon-xs"
+        }
+      }
+    },
+    "icon-sm": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-icon-sm"
+        }
+      }
+    },
+    "icon-md": {
+      "$value": "20px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-icon-md"
+        }
+      }
+    },
+    "icon-lg": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-icon-lg"
+        }
+      }
+    },
+    "icon-xl": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-icon-xl"
+        }
+      }
+    },
+    "icon-2xl": {
+      "$value": "40px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-icon-2xl"
+        }
+      }
+    },
+    "icon-3xl": {
+      "$value": "48px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-icon-3xl"
+        }
+      }
+    },
+    "component-sm": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-component-sm"
+        }
+      }
+    },
+    "component-md": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-component-md"
+        }
+      }
+    },
+    "component-lg": {
+      "$value": "40px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-component-lg"
+        }
+      }
+    },
+    "component-xl": {
+      "$value": "48px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-component-xl"
+        }
+      }
+    },
+    "component-2xl": {
+      "$value": "64px",
+      "$type": "dimension",
+      "$extensions": {
+        "css": {
+          "var": "--size-component-2xl"
+        }
+      }
+    }
+  }
+}
