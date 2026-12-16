@@ -1,6 +1,7 @@
 // Generates the tokens/ folder (W3C design-token JSON, one file per category and theme)
 // from styles/tokens.css.  Usage: npm run tokens   |   npm run tokens -- --check
-import fs from "node:fs";
+import fs from "node:fs";// A workflow (.github/workflows/tokens.yml) also runs this on non-main branches.
+
 import path from "node:path";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
