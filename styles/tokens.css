@@ -5,8 +5,8 @@
    `npm run tokens`. Non-variable tokens (text styles, shadows) live in figma/extras.css.
 
    Default: brand DFT, light, desktop.
-     [data-theme="dark"]  dark theme
-     [data-brand="DFT2"]  brand DFT2 (combine with data-theme="dark")
+     data-theme="dark" on <html>   dark theme
+     data-brand="DFT2" on <html>   brand DFT2 (combine with the dark theme)
    ========================================================================== */
 
 :root {
