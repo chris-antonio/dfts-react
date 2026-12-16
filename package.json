@@ -18,8 +18,8 @@
   "scripts": {
     "build": "node scripts/build-package.mjs",
     "prepare": "npm run build",
-    "test": "node scripts/smoke-test.mjs && node scripts/build-tokens.mjs --check",
-    "tokens": "node scripts/build-tokens.mjs",
+    "test": "node scripts/smoke-test.mjs && node scripts/build-tokens.mjs --check && node scripts/build-css.mjs --check",
+    "tokens": "node scripts/build-tokens.mjs && node scripts/build-css.mjs",
     "docs": "node scripts/build-docs.mjs",
     "mcp": "node mcp/server.mjs",
     "storybook": "npm run build && storybook dev -p 6006",

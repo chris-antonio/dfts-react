@@ -1,8 +1,8 @@
-name: Sync tokens folder
+name: Sync tokens folder and tokens.css
 on:
   push:
     branches-ignore: [main]
-    paths: ["styles/tokens.css", "scripts/build-tokens.mjs", "package.json"]
+    paths: ["figma/**", "tokens/**", "scripts/build-tokens.mjs", "scripts/build-css.mjs", "package.json", ".github/workflows/tokens.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,9 +14,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/build-tokens.mjs
+      - run: node scripts/build-css.mjs
       - name: Commit regenerated tokens
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tokens
-          git diff --cached --quiet || (git commit -m "Regenerate tokens folder" && git push)
+          git add tokens styles/tokens.css
+          git diff --cached --quiet || (git commit -m "Regenerate tokens and tokens.css" && git push)
