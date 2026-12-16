@@ -15,7 +15,8 @@ function parseTokens() {
   const dark = css.indexOf('[data-theme="dark"]');
   const grab = (s) => Object.fromEntries([...s.matchAll(/--([\w-]+)\s*:\s*([^;]+);/g)].map((m) => [m[1], m[2].trim()]));
   const light = grab(dark === -1 ? css : css.slice(0, dark));
-  const darkMap = dark === -1 ? {} : grab(css.slice(dark));
+  const darkEnd = dark === -1 ? -1 : css.indexOf("[data-brand", dark);
+  const darkMap = dark === -1 ? {} : grab(css.slice(dark, darkEnd === -1 ? undefined : darkEnd));
   return Object.keys(light).map((name) => ({ name: `--${name}`, light: light[name], dark: darkMap[name] ?? light[name] }))
     .concat(Object.keys(darkMap).filter((n) => !(n in light)).map((n) => ({ name: `--${n}`, light: undefined, dark: darkMap[n] })));
 }
