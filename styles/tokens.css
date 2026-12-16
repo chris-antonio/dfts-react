@@ -39,6 +39,13 @@
   --feedback-error-400:#f14d41; --feedback-error-500:#ed2012; --feedback-error-600:#be1a0e; --feedback-error-700:#8e130b;
   --feedback-error-800:#5f0d07; --feedback-error-900:#2f0604;
 
+  /* ---- 1a. Dimensions (primitives) ------------------------------------- */
+  --dimension-2:2px; --dimension-4:4px; --dimension-8:8px; --dimension-12:12px; --dimension-16:16px; --dimension-20:20px;
+  --dimension-24:24px; --dimension-28:28px; --dimension-32:32px; --dimension-36:36px; --dimension-40:40px; --dimension-44:44px;
+  --dimension-48:48px; --dimension-52:52px; --dimension-56:56px; --dimension-60:60px; --dimension-64:64px; --dimension-72:72px;
+  --dimension-80:80px; --dimension-88:88px; --dimension-96:96px; --dimension-104:104px; --dimension-112:112px; --dimension-120:120px;
+  --dimension-128:128px;
+
   /* ---- 2. Semantic Colour Tokens (light) -------------------------------- */
   --surface-neutral-default:var(--neutral-50); --surface-neutral-subtle:var(--neutral-100); --surface-neutral-strong:var(--neutral-200); --surface-neutral-on:var(--neutral-900);
   --surface-brand-default:var(--brand-500); --surface-brand-subtle:var(--brand-50); --surface-brand-strong:var(--brand-600); --surface-brand-on:var(--neutral-50);
@@ -60,14 +67,14 @@
   --border-error-default:var(--feedback-error-500); --border-error-subtle:var(--feedback-error-200); --border-error-strong:var(--feedback-error-700); --border-error-on:var(--neutral-50);
 
   /* ---- 3. Spacing -------------------------------------------------------- */
-  --spacing-none:0px; --spacing-3xs:2px; --spacing-2xs:4px; --spacing-xs:8px; --spacing-sm:12px;
-  --spacing-md:16px; --spacing-lg:24px; --spacing-xl:32px; --spacing-2xl:40px; --spacing-3xl:48px;
-  --spacing-4xl:64px; --spacing-5xl:80px; --spacing-6xl:96px; --spacing-7xl:112px; --spacing-8xl:128px;
+  --spacing-none:0px; --spacing-3xs:var(--dimension-2); --spacing-2xs:var(--dimension-4); --spacing-xs:var(--dimension-8); --spacing-sm:var(--dimension-12);
+  --spacing-md:var(--dimension-16); --spacing-lg:var(--dimension-24); --spacing-xl:var(--dimension-32); --spacing-2xl:var(--dimension-40); --spacing-3xl:var(--dimension-48);
+  --spacing-4xl:var(--dimension-64); --spacing-5xl:var(--dimension-80); --spacing-6xl:var(--dimension-96); --spacing-7xl:var(--dimension-112); --spacing-8xl:var(--dimension-128);
 
   /* ---- 4. Border Radius --------------------------------------------------- */
-  --radius-none:0px; --radius-xs:2px; --radius-sm:4px; --radius-md:8px; --radius-lg:12px;
-  --radius-xl:16px; --radius-2xl:24px; --radius-3xl:32px; --radius-4xl:40px; --radius-5xl:48px;
-  --radius-6xl:64px; --radius-7xl:80px; --radius-8xl:128px; --radius-full:9999px;
+  --radius-none:0px; --radius-xs:var(--dimension-2); --radius-sm:var(--dimension-4); --radius-md:var(--dimension-8); --radius-lg:var(--dimension-12);
+  --radius-xl:var(--dimension-16); --radius-2xl:var(--dimension-24); --radius-3xl:var(--dimension-32); --radius-4xl:var(--dimension-40); --radius-5xl:var(--dimension-48);
+  --radius-6xl:var(--dimension-64); --radius-7xl:var(--dimension-80); --radius-8xl:var(--dimension-128); --radius-full:9999px;
 
   /* ---- 5. Border Width ----------------------------------------------------- */
   --border-width-none:0px; --border-width-thin:1px; --border-width-medium:2px; --border-width-thick:4px;
@@ -109,10 +116,10 @@
   --text-hero-sm-family:var(--font-family-primary); --text-hero-sm-size:var(--font-size-72); --text-hero-sm-line:var(--line-height-72); --text-hero-sm-weight:var(--font-weight-bold); --text-hero-sm-tracking:var(--letter-spacing-neg-2);
 
   /* ---- 8. Sizes -------------------------------------------------------------- */
-  --size-icon-xs:12px; --size-icon-sm:16px; --size-icon-md:20px; --size-icon-lg:24px;
-  --size-icon-xl:32px; --size-icon-2xl:40px; --size-icon-3xl:48px;
-  --size-component-sm:24px; --size-component-md:32px; --size-component-lg:40px;
-  --size-component-xl:48px; --size-component-2xl:64px;
+  --size-icon-xs:var(--dimension-12); --size-icon-sm:var(--dimension-16); --size-icon-md:var(--dimension-20); --size-icon-lg:var(--dimension-24);
+  --size-icon-xl:var(--dimension-32); --size-icon-2xl:var(--dimension-40); --size-icon-3xl:var(--dimension-48);
+  --size-component-sm:var(--dimension-24); --size-component-md:var(--dimension-32); --size-component-lg:var(--dimension-40);
+  --size-component-xl:var(--dimension-48); --size-component-2xl:var(--dimension-64);
 
   /* ---- 9. Breakpoints ---------------------------------------------------------- */
   --screen-mobile:390px; --screen-tablet:768px; --screen-desktop:1440px;
@@ -135,9 +142,9 @@
 
   /* ---- 12. Component Tokens (Applied) — light values -------------------------- */
   /* Button */
-  --Button-sm-padding-horizontal:var(--spacing-xs); --Button-sm-padding-vertical:var(--spacing-3xs); --Button-sm-gap:var(--spacing-2xs); --Button-sm-height:var(--size-icon-xl); --Button-sm-border-radius:var(--radius-md);
-  --Button-md-padding-horizontal:var(--spacing-sm); --Button-md-padding-vertical:var(--spacing-2xs); --Button-md-gap:var(--spacing-xs); --Button-md-height:var(--size-icon-2xl); --Button-md-border-radius:var(--radius-md);
-  --Button-lg-padding-horizontal:var(--spacing-md); --Button-lg-padding-vertical:var(--spacing-xs); --Button-lg-gap:var(--spacing-sm); --Button-lg-height:var(--size-icon-3xl); --Button-lg-border-radius:var(--radius-md);
+  --Button-sm-padding-horizontal:var(--spacing-xs); --Button-sm-padding-vertical:var(--spacing-3xs); --Button-sm-gap:var(--spacing-2xs); --Button-sm-height:var(--size-component-md); --Button-sm-border-radius:var(--radius-md);
+  --Button-md-padding-horizontal:var(--spacing-sm); --Button-md-padding-vertical:var(--spacing-2xs); --Button-md-gap:var(--spacing-xs); --Button-md-height:var(--size-component-lg); --Button-md-border-radius:var(--radius-md);
+  --Button-lg-padding-horizontal:var(--spacing-md); --Button-lg-padding-vertical:var(--spacing-xs); --Button-lg-gap:var(--spacing-sm); --Button-lg-height:var(--size-component-xl); --Button-lg-border-radius:var(--radius-md);
   --Button-default-border-width:var(--border-width-thin); --Button-focused-border-width:var(--border-width-medium);
   --Button-primary-default-background:var(--surface-brand-default); --Button-primary-default-content:var(--content-brand-on);
   --Button-primary-hover-background:var(--surface-brand-strong); --Button-primary-pressed-background:var(--surface-brand-strong);
@@ -148,7 +155,7 @@
   --Button-secondary-focused-border:var(--border-brand-strong); --Button-secondary-disabled-content:var(--content-neutral-subtle); --Button-secondary-disabled-border:var(--border-neutral-subtle);
   --Button-ghost-default-content:var(--content-brand-default); --Button-ghost-hover-background:var(--surface-neutral-subtle); --Button-ghost-pressed-background:var(--surface-neutral-strong);
   --Button-ghost-focused-border:var(--border-brand-strong); --Button-ghost-disabled-content:var(--content-neutral-subtle);
-  --Button-destructive-default-background:var(--surface-error-default); --Button-destructive-default-content:var(--content-neutral-on);
+  --Button-destructive-default-background:var(--surface-error-default); --Button-destructive-default-content:var(--surface-error-on);
   --Button-destructive-hover-background:var(--surface-error-strong); --Button-destructive-pressed-background:var(--surface-error-strong);
   --Button-destructive-focused-background:var(--surface-error-default); --Button-destructive-focused-border:var(--border-error-strong);
   --Button-destructive-disabled-background:var(--surface-neutral-subtle); --Button-destructive-disabled-content:var(--content-neutral-subtle);
@@ -157,12 +164,12 @@
   --Chip-sm-padding-horizontal:var(--spacing-2xs); --Chip-sm-padding-vertical:var(--spacing-3xs); --Chip-sm-gap:var(--spacing-2xs); --Chip-sm-border-radius:var(--radius-full); --Chip-sm-border-width:var(--border-width-thin);
   --Chip-md-padding-horizontal:var(--spacing-xs); --Chip-md-padding-vertical:var(--spacing-2xs); --Chip-md-gap:var(--spacing-2xs); --Chip-md-border-radius:var(--radius-full); --Chip-md-border-width:var(--border-width-thin);
   --Chip-lg-padding-horizontal:var(--spacing-sm); --Chip-lg-padding-vertical:var(--spacing-xs); --Chip-lg-gap:var(--spacing-2xs); --Chip-lg-border-radius:var(--radius-full); --Chip-lg-border-width:var(--border-width-thin);
-  --Chip-filled-default-background:var(--surface-brand-subtle); --Chip-filled-default-content:var(--surface-brand-strong);
-  --Chip-filled-hover-background:var(--surface-brand-default); --Chip-filled-hover-content:var(--surface-neutral-default);
-  --Chip-filled-pressed-background:var(--surface-brand-default); --Chip-filled-pressed-content:var(--surface-neutral-default);
-  --Chip-outlined-default-background:var(--surface-neutral-default); --Chip-outlined-default-border:var(--border-brand-default); --Chip-outlined-default-content:var(--surface-brand-strong);
-  --Chip-outlined-hover-background:var(--surface-neutral-subtle); --Chip-outlined-hover-content:var(--surface-brand-strong); --Chip-outlined-hover-border:var(--border-brand-default);
-  --Chip-outlined-pressed-background:var(--surface-neutral-subtle); --Chip-outlined-pressed-border:var(--border-brand-default); --Chip-outlined-pressed-content:var(--surface-brand-strong);
+  --Chip-filled-default-background:var(--surface-brand-subtle); --Chip-filled-default-content:var(--content-brand-default);
+  --Chip-filled-hover-background:var(--surface-brand-default); --Chip-filled-hover-content:var(--content-brand-on);
+  --Chip-filled-pressed-background:var(--surface-brand-default); --Chip-filled-pressed-content:var(--content-brand-on);
+  --Chip-outlined-default-background:var(--surface-neutral-default); --Chip-outlined-default-border:var(--border-brand-default); --Chip-outlined-default-content:var(--content-brand-default);
+  --Chip-outlined-hover-background:var(--surface-neutral-subtle); --Chip-outlined-hover-content:var(--content-brand-default); --Chip-outlined-hover-border:var(--border-brand-default);
+  --Chip-outlined-pressed-background:var(--surface-neutral-subtle); --Chip-outlined-pressed-border:var(--border-brand-default); --Chip-outlined-pressed-content:var(--content-brand-default);
   --Chip-error-background:var(--surface-error-subtle); --Chip-error-border:var(--border-error-default); --Chip-error-content:var(--content-error-default);
   --Chip-disabled-background:var(--surface-neutral-subtle); --Chip-disabled-content:var(--content-neutral-subtle);
 
@@ -170,9 +177,9 @@
   --Form-Controls-sm-size:var(--size-icon-sm); --Form-Controls-sm-gap:var(--spacing-xs); --Form-Controls-sm-border-width:var(--border-width-medium); --Form-Controls-sm-border-radius:var(--radius-sm);
   --Form-Controls-md-size:var(--size-icon-md); --Form-Controls-md-gap:var(--spacing-xs); --Form-Controls-md-border-width:var(--border-width-medium); --Form-Controls-md-border-radius:var(--radius-sm);
   --Form-Controls-lg-size:var(--size-icon-lg); --Form-Controls-lg-gap:var(--spacing-xs); --Form-Controls-lg-border-width:var(--border-width-medium); --Form-Controls-lg-border-radius:var(--radius-sm);
-  --Form-Controls-switch-sm-track-width:var(--size-icon-lg); --Form-Controls-switch-sm-border-radius:var(--radius-full);
-  --Form-Controls-switch-md-track-width:var(--size-icon-xl); --Form-Controls-switch-md-border-radius:var(--radius-full);
-  --Form-Controls-switch-lg-track-width:var(--size-icon-2xl); --Form-Controls-switch-lg-border-radius:var(--radius-full);
+  --Form-Controls-switch-sm-track-width:var(--size-component-sm); --Form-Controls-switch-sm-border-radius:var(--radius-full);
+  --Form-Controls-switch-md-track-width:var(--size-component-md); --Form-Controls-switch-md-border-radius:var(--radius-full);
+  --Form-Controls-switch-lg-track-width:var(--size-component-lg); --Form-Controls-switch-lg-border-radius:var(--radius-full);
   --Form-Controls-switch-on-track:var(--surface-brand-default); --Form-Controls-switch-off-track:var(--surface-neutral-strong); --Form-Controls-switch-off-border:var(--border-neutral-strong); --Form-Controls-switch-thumb:var(--content-neutral-on);
   --Form-Controls-default-border:var(--border-neutral-strong); --Form-Controls-checked-background:var(--surface-brand-default); --Form-Controls-checked-content:var(--content-brand-on);
   --Form-Controls-hover-border:var(--border-brand-default); --Form-Controls-focused-border:var(--border-brand-strong);
@@ -181,9 +188,9 @@
   --Form-Controls-label-default:var(--content-neutral-default);
 
   /* Input-Fields */
-  --Input-Fields-sm-padding-horizontal:var(--spacing-xs); --Input-Fields-sm-padding-vertical:var(--spacing-xs); --Input-Fields-sm-height:var(--size-icon-xl); --Input-Fields-sm-border-radius:var(--radius-md); --Input-Fields-sm-gap:var(--spacing-xs); --Input-Fields-sm-border-width:var(--border-width-thin);
-  --Input-Fields-md-padding-horizontal:var(--spacing-sm); --Input-Fields-md-padding-vertical:var(--spacing-xs); --Input-Fields-md-height:var(--size-icon-2xl); --Input-Fields-md-border-radius:var(--radius-md); --Input-Fields-md-gap:var(--spacing-xs); --Input-Fields-md-border-width:var(--border-width-thin);
-  --Input-Fields-lg-padding-horizontal:var(--spacing-md); --Input-Fields-lg-padding-vertical:var(--spacing-sm); --Input-Fields-lg-height:var(--size-icon-3xl); --Input-Fields-lg-border-radius:var(--radius-md); --Input-Fields-lg-gap:var(--spacing-xs); --Input-Fields-lg-border-width:var(--border-width-thin);
+  --Input-Fields-sm-padding-horizontal:var(--spacing-xs); --Input-Fields-sm-padding-vertical:var(--spacing-xs); --Input-Fields-sm-height:var(--size-component-md); --Input-Fields-sm-border-radius:var(--radius-md); --Input-Fields-sm-gap:var(--spacing-xs); --Input-Fields-sm-border-width:var(--border-width-thin);
+  --Input-Fields-md-padding-horizontal:var(--spacing-sm); --Input-Fields-md-padding-vertical:var(--spacing-xs); --Input-Fields-md-height:var(--size-component-lg); --Input-Fields-md-border-radius:var(--radius-md); --Input-Fields-md-gap:var(--spacing-xs); --Input-Fields-md-border-width:var(--border-width-thin);
+  --Input-Fields-lg-padding-horizontal:var(--spacing-md); --Input-Fields-lg-padding-vertical:var(--spacing-sm); --Input-Fields-lg-height:var(--size-component-xl); --Input-Fields-lg-border-radius:var(--radius-md); --Input-Fields-lg-gap:var(--spacing-xs); --Input-Fields-lg-border-width:var(--border-width-thin);
   --Input-Fields-label-gap:var(--spacing-2xs); --Input-Fields-focused-border-width:var(--border-width-medium);
   --Input-Fields-label-color:var(--content-neutral-subtle); --Input-Fields-focused-border:var(--border-brand-strong);
   --Input-Fields-default-background:var(--surface-neutral-default); --Input-Fields-default-border:var(--border-neutral-default); --Input-Fields-default-content:var(--content-neutral-default); --Input-Fields-default-placeholder:var(--content-neutral-subtle);
@@ -210,7 +217,7 @@
 
   /* Tooltip */
   --Tooltip-padding-horizontal:var(--spacing-xs); --Tooltip-padding-vertical:var(--spacing-2xs); --Tooltip-border-radius:var(--radius-sm);
-  --Tooltip-background:var(--surface-neutral-on); --Tooltip-content:var(--content-neutral-on); --Tooltip-arrow:var(--content-neutral-default);
+  --Tooltip-background:var(--content-neutral-default); --Tooltip-content:var(--content-neutral-on); --Tooltip-arrow:var(--content-neutral-default);
 
   /* Loader */
   --Loader-sm-size:var(--size-icon-sm); --Loader-sm-border-width:var(--border-width-medium); --Loader-md-size:var(--size-icon-lg); --Loader-md-border-width:var(--border-width-medium); --Loader-lg-size:var(--size-icon-xl); --Loader-lg-border-width:var(--border-width-medium);
@@ -222,13 +229,13 @@
 
   /* Link */
   --Link-sm-gap:var(--spacing-2xs); --Link-md-gap:var(--spacing-2xs); --Link-lg-gap:var(--spacing-2xs);
-  --Link-default-content:var(--content-brand-default); --Link-hover-content:var(--content-brand-default); --Link-pressed-content:var(--content-neutral-on);
+  --Link-default-content:var(--content-brand-default); --Link-hover-content:var(--content-brand-default); --Link-pressed-content:var(--content-brand-on);
   --Link-focused-border:var(--border-brand-strong); --Link-error-content:var(--content-error-default); --Link-disabled-content:var(--content-neutral-subtle);
 
   /* Avatar */
   --Avatar-sm-size:var(--size-icon-sm); --Avatar-sm-border-radius:var(--radius-full); --Avatar-md-size:var(--size-icon-md); --Avatar-md-border-radius:var(--radius-full);
-  --Avatar-lg-size:var(--size-icon-lg); --Avatar-lg-border-radius:var(--radius-full); --Avatar-xl-size:var(--size-icon-2xl); --Avatar-xl-border-radius:var(--radius-full);
-  --Avatar-xxl-size:var(--size-icon-3xl); --Avatar-xxl-border-radius:var(--radius-full);
+  --Avatar-lg-size:var(--size-icon-lg); --Avatar-lg-border-radius:var(--radius-full); --Avatar-xl-size:var(--size-component-lg); --Avatar-xl-border-radius:var(--radius-full);
+  --Avatar-xxl-size:var(--size-component-xl); --Avatar-xxl-border-radius:var(--radius-full);
   --Avatar-background:var(--surface-brand-subtle); --Avatar-content:var(--content-brand-default); --Avatar-icon:var(--content-brand-default);
 
   /* Divider */
@@ -256,12 +263,12 @@
   --Modal-background:var(--surface-neutral-default); --Modal-title:var(--content-neutral-default); --Modal-divider:var(--border-neutral-subtle); --Modal-close-icon:var(--content-neutral-subtle);
 
   /* Tabs */
-  --Tabs-padding-horizontal:var(--spacing-md); --Tabs-padding-vertical:var(--spacing-sm); --Tabs-indicator-height:var(--spacing-3xs);
+  --Tabs-padding-horizontal:var(--spacing-md); --Tabs-padding-vertical:var(--spacing-sm); --Tabs-indicator-height:var(--border-width-medium);
   --Tabs-default-content:var(--content-neutral-subtle); --Tabs-hover-background:var(--surface-neutral-subtle); --Tabs-active-content:var(--content-brand-default);
   --Tabs-active-indicator:var(--surface-brand-default); --Tabs-disabled-content:var(--content-neutral-subtle); --Tabs-border:var(--border-neutral-default);
 
   /* Menu */
-  --Menu-item-padding-h:var(--spacing-sm); --Menu-item-height:var(--size-icon-lg); --Menu-item-gap:var(--spacing-xs); --Menu-item-border-radius:var(--radius-md);
+  --Menu-item-padding-h:var(--spacing-sm); --Menu-item-height:var(--size-component-sm); --Menu-item-gap:var(--spacing-xs); --Menu-item-border-radius:var(--radius-md);
   --Menu-panel-padding:var(--spacing-xs); --Menu-panel-border-radius:var(--radius-xl); --Menu-panel-border-width:var(--border-width-thin);
   --Menu-panel-background:var(--surface-neutral-default); --Menu-panel-border:var(--border-neutral-default); --Menu-item-default-content:var(--content-neutral-default);
   --Menu-item-hover-background:var(--surface-neutral-subtle); --Menu-item-active-background:var(--surface-brand-subtle); --Menu-item-active-content:var(--content-brand-default);
@@ -274,30 +281,30 @@
 
   /* Navigation-Controls */
   --Navigation-Controls-filter-padding-h:var(--spacing-sm); --Navigation-Controls-filter-padding-v:var(--spacing-2xs); --Navigation-Controls-filter-border-radius:var(--radius-full); --Navigation-Controls-filter-border-width:var(--border-width-thin);
-  --Navigation-Controls-segment-padding-h:var(--spacing-md); --Navigation-Controls-segment-height:var(--size-icon-lg); --Navigation-Controls-segment-border-radius:var(--radius-md);
+  --Navigation-Controls-segment-padding-h:var(--spacing-md); --Navigation-Controls-segment-height:var(--size-component-sm); --Navigation-Controls-segment-border-radius:var(--radius-md);
   --Navigation-Controls-filter-default-background:var(--surface-neutral-default); --Navigation-Controls-filter-default-border:var(--border-neutral-default); --Navigation-Controls-filter-default-content:var(--content-neutral-default);
   --Navigation-Controls-filter-active-background:var(--surface-brand-subtle); --Navigation-Controls-filter-active-border:var(--border-brand-default); --Navigation-Controls-filter-active-content:var(--content-brand-default);
   --Navigation-Controls-filter-hover-background:var(--surface-neutral-subtle); --Navigation-Controls-filter-disabled-content:var(--content-neutral-subtle);
   --Navigation-Controls-segment-track-background:var(--surface-neutral-subtle); --Navigation-Controls-segment-track-border:var(--border-neutral-default);
-  --Navigation-Controls-segment-active-background:var(--surface-brand-on); --Navigation-Controls-segment-active-content:var(--content-brand-default);
+  --Navigation-Controls-segment-active-background:var(--surface-neutral-default); --Navigation-Controls-segment-active-content:var(--content-brand-default);
   --Navigation-Controls-segment-default-content:var(--content-neutral-subtle); --Navigation-Controls-segment-disabled-content:var(--content-neutral-subtle);
 
   /* Table */
-  --Table-cell-padding-h:var(--spacing-sm); --Table-cell-height:var(--size-icon-lg); --Table-cell-border-width:var(--border-width-thin);
+  --Table-cell-padding-h:var(--spacing-sm); --Table-cell-height:var(--size-component-sm); --Table-cell-border-width:var(--border-width-thin);
   --Table-header-background:var(--surface-neutral-strong); --Table-header-content:var(--content-neutral-default); --Table-header-hover-background:var(--surface-neutral-subtle); --Table-header-sorted-content:var(--content-brand-default);
   --Table-cell-default-background:var(--surface-neutral-default); --Table-cell-default-content:var(--content-neutral-default); --Table-cell-hover-background:var(--surface-neutral-subtle);
   --Table-cell-selected-background:var(--surface-brand-subtle); --Table-cell-selected-content:var(--content-brand-default);
   --Table-cell-error-background:var(--surface-error-subtle); --Table-cell-error-content:var(--content-error-default); --Table-border:var(--border-neutral-default);
 
   /* Date-Picker */
-  --Date-Picker-padding:var(--spacing-md); --Date-Picker-border-radius:var(--radius-xl); --Date-Picker-cell-size:var(--size-icon-lg); --Date-Picker-cell-radius:var(--radius-md); --Date-Picker-border-width:var(--border-width-thin);
+  --Date-Picker-padding:var(--spacing-md); --Date-Picker-border-radius:var(--radius-xl); --Date-Picker-cell-size:var(--size-component-sm); --Date-Picker-cell-radius:var(--radius-md); --Date-Picker-border-width:var(--border-width-thin);
   --Date-Picker-background:var(--surface-neutral-default); --Date-Picker-border:var(--border-neutral-default); --Date-Picker-header-content:var(--content-neutral-default); --Date-Picker-nav-content:var(--content-brand-default);
   --Date-Picker-weekday-content:var(--content-neutral-subtle); --Date-Picker-day-default-content:var(--content-neutral-default); --Date-Picker-day-hover-background:var(--surface-neutral-subtle);
   --Date-Picker-day-today-background:var(--surface-brand-subtle); --Date-Picker-day-today-content:var(--content-brand-default);
   --Date-Picker-day-selected-background:var(--surface-brand-default); --Date-Picker-day-selected-content:var(--content-brand-on);
 
   /* Bottom-Sheet */
-  --Bottom-Sheet-border-radius-top:var(--radius-xl); --Bottom-Sheet-header-padding:var(--spacing-lg); --Bottom-Sheet-handle-width:var(--size-icon-xl); --Bottom-Sheet-handle-height:var(--spacing-3xs);
+  --Bottom-Sheet-border-radius-top:var(--radius-xl); --Bottom-Sheet-header-padding:var(--spacing-lg); --Bottom-Sheet-handle-width:var(--spacing-xl); --Bottom-Sheet-handle-height:var(--spacing-3xs);
   --Bottom-Sheet-background:var(--surface-neutral-default); --Bottom-Sheet-handle:var(--border-neutral-default); --Bottom-Sheet-title:var(--content-neutral-default); --Bottom-Sheet-close-icon:var(--content-neutral-subtle);
 
   /* Carousel */
