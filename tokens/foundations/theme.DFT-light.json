@@ -1,0 +1,841 @@
+{
+  "$extensions": {
+    "com.figma.collectionName": "theme",
+    "com.figma.modeName": "DFT-light",
+    "com.figma.file": "Foundations"
+  },
+  "surface": {
+    "neutral": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/neutral/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.100}",
+        "$extensions": {
+          "com.figma.variableName": "surface/neutral/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/100",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.200}",
+        "$extensions": {
+          "com.figma.variableName": "surface/neutral/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/200",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.900}",
+        "$extensions": {
+          "com.figma.variableName": "surface/neutral/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/900",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "brand": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.500}",
+        "$extensions": {
+          "com.figma.variableName": "surface/brand/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/brand/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.600}",
+        "$extensions": {
+          "com.figma.variableName": "surface/brand/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/brand/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "info": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.500}",
+        "$extensions": {
+          "com.figma.variableName": "surface/info/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/info/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.600}",
+        "$extensions": {
+          "com.figma.variableName": "surface/info/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/info/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "success": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.500}",
+        "$extensions": {
+          "com.figma.variableName": "surface/success/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/success/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.600}",
+        "$extensions": {
+          "com.figma.variableName": "surface/success/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/success/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "warning": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.500}",
+        "$extensions": {
+          "com.figma.variableName": "surface/warning/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/warning/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.600}",
+        "$extensions": {
+          "com.figma.variableName": "surface/warning/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.900}",
+        "$extensions": {
+          "com.figma.variableName": "surface/warning/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/900",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "error": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.500}",
+        "$extensions": {
+          "com.figma.variableName": "surface/error/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/error/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.600}",
+        "$extensions": {
+          "com.figma.variableName": "surface/error/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "surface/error/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    }
+  },
+  "content": {
+    "neutral": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.900}",
+        "$extensions": {
+          "com.figma.variableName": "content/neutral/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/900",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.600}",
+        "$extensions": {
+          "com.figma.variableName": "content/neutral/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.700}",
+        "$extensions": {
+          "com.figma.variableName": "content/neutral/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "content/neutral/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "brand": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.600}",
+        "$extensions": {
+          "com.figma.variableName": "content/brand/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.400}",
+        "$extensions": {
+          "com.figma.variableName": "content/brand/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/400",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.700}",
+        "$extensions": {
+          "com.figma.variableName": "content/brand/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "content/brand/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "info": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.600}",
+        "$extensions": {
+          "com.figma.variableName": "content/info/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.400}",
+        "$extensions": {
+          "com.figma.variableName": "content/info/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/400",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.700}",
+        "$extensions": {
+          "com.figma.variableName": "content/info/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "content/info/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "success": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.600}",
+        "$extensions": {
+          "com.figma.variableName": "content/success/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.400}",
+        "$extensions": {
+          "com.figma.variableName": "content/success/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/400",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.700}",
+        "$extensions": {
+          "com.figma.variableName": "content/success/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "content/success/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "warning": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.600}",
+        "$extensions": {
+          "com.figma.variableName": "content/warning/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.400}",
+        "$extensions": {
+          "com.figma.variableName": "content/warning/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/400",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.700}",
+        "$extensions": {
+          "com.figma.variableName": "content/warning/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.900}",
+        "$extensions": {
+          "com.figma.variableName": "content/warning/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/900",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "error": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.600}",
+        "$extensions": {
+          "com.figma.variableName": "content/error/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/600",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.400}",
+        "$extensions": {
+          "com.figma.variableName": "content/error/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/400",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.700}",
+        "$extensions": {
+          "com.figma.variableName": "content/error/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "content/error/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    }
+  },
+  "border": {
+    "neutral": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.300}",
+        "$extensions": {
+          "com.figma.variableName": "border/neutral/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/300",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.200}",
+        "$extensions": {
+          "com.figma.variableName": "border/neutral/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/200",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.500}",
+        "$extensions": {
+          "com.figma.variableName": "border/neutral/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.900}",
+        "$extensions": {
+          "com.figma.variableName": "border/neutral/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/900",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "brand": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.500}",
+        "$extensions": {
+          "com.figma.variableName": "border/brand/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.200}",
+        "$extensions": {
+          "com.figma.variableName": "border/brand/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/200",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.brand.700}",
+        "$extensions": {
+          "com.figma.variableName": "border/brand/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "brand/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "border/brand/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "info": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.500}",
+        "$extensions": {
+          "com.figma.variableName": "border/info/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.200}",
+        "$extensions": {
+          "com.figma.variableName": "border/info/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/200",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.info.700}",
+        "$extensions": {
+          "com.figma.variableName": "border/info/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/info/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "border/info/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "success": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.500}",
+        "$extensions": {
+          "com.figma.variableName": "border/success/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.200}",
+        "$extensions": {
+          "com.figma.variableName": "border/success/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/200",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.success.700}",
+        "$extensions": {
+          "com.figma.variableName": "border/success/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/success/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "border/success/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "warning": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.500}",
+        "$extensions": {
+          "com.figma.variableName": "border/warning/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.200}",
+        "$extensions": {
+          "com.figma.variableName": "border/warning/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/200",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.warning.700}",
+        "$extensions": {
+          "com.figma.variableName": "border/warning/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/warning/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.900}",
+        "$extensions": {
+          "com.figma.variableName": "border/warning/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/900",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    },
+    "error": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.500}",
+        "$extensions": {
+          "com.figma.variableName": "border/error/default",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/500",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.200}",
+        "$extensions": {
+          "com.figma.variableName": "border/error/subtle",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/200",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{brand-DFT.feedback.error.700}",
+        "$extensions": {
+          "com.figma.variableName": "border/error/strong",
+          "com.figma.aliasData": {
+            "targetVariableName": "feedback/error/700",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{brand-DFT.neutral.50}",
+        "$extensions": {
+          "com.figma.variableName": "border/error/on",
+          "com.figma.aliasData": {
+            "targetVariableName": "neutral/50",
+            "targetVariableSetName": "brand-DFT"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "$extensions": {
+    "com.figma.collectionName": "viewport",
+    "com.figma.modeName": "desktop",
+    "com.figma.file": "Foundations"
+  },
+  "border-width": {
+    "none": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "border-width/none"
+      }
+    },
+    "thin": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "border-width/thin"
+      }
+    },
+    "medium": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "border-width/medium"
+      }
+    },
+    "thick": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "border-width/thick"
+      }
+    }
+  },
+  "spacing": {
+    "none": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "spacing/none"
+      }
+    },
+    "3xs": {
+      "$type": "dimension",
+      "$value": "{dimensions.2}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/3xs",
+        "com.figma.aliasData": {
+          "targetVariableName": "2",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "2xs": {
+      "$type": "dimension",
+      "$value": "{dimensions.4}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/2xs",
+        "com.figma.aliasData": {
+          "targetVariableName": "4",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{dimensions.8}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/xs",
+        "com.figma.aliasData": {
+          "targetVariableName": "8",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{dimensions.12}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/sm",
+        "com.figma.aliasData": {
+          "targetVariableName": "12",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{dimensions.16}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/md",
+        "com.figma.aliasData": {
+          "targetVariableName": "16",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{dimensions.24}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/lg",
+        "com.figma.aliasData": {
+          "targetVariableName": "24",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.32}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "32",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.40}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/2xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "40",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.48}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/3xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "48",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.64}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/4xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "64",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.80}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/5xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "80",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.96}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/6xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "96",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "7xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.112}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/7xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "112",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "8xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.128}",
+      "$extensions": {
+        "com.figma.variableName": "spacing/8xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "128",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    }
+  },
+  "radius": {
+    "none": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "radius/none"
+      }
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{dimensions.2}",
+      "$extensions": {
+        "com.figma.variableName": "radius/xs",
+        "com.figma.aliasData": {
+          "targetVariableName": "2",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{dimensions.4}",
+      "$extensions": {
+        "com.figma.variableName": "radius/sm",
+        "com.figma.aliasData": {
+          "targetVariableName": "4",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{dimensions.8}",
+      "$extensions": {
+        "com.figma.variableName": "radius/md",
+        "com.figma.aliasData": {
+          "targetVariableName": "8",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{dimensions.12}",
+      "$extensions": {
+        "com.figma.variableName": "radius/lg",
+        "com.figma.aliasData": {
+          "targetVariableName": "12",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.16}",
+      "$extensions": {
+        "com.figma.variableName": "radius/xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "16",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.24}",
+      "$extensions": {
+        "com.figma.variableName": "radius/2xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "24",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.32}",
+      "$extensions": {
+        "com.figma.variableName": "radius/3xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "32",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.40}",
+      "$extensions": {
+        "com.figma.variableName": "radius/4xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "40",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.48}",
+      "$extensions": {
+        "com.figma.variableName": "radius/5xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "48",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.64}",
+      "$extensions": {
+        "com.figma.variableName": "radius/6xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "64",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "7xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.80}",
+      "$extensions": {
+        "com.figma.variableName": "radius/7xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "80",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "8xl": {
+      "$type": "dimension",
+      "$value": "{dimensions.128}",
+      "$extensions": {
+        "com.figma.variableName": "radius/8xl",
+        "com.figma.aliasData": {
+          "targetVariableName": "128",
+          "targetVariableSetName": "dimensions"
+        }
+      }
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "radius/full"
+      }
+    }
+  },
+  "size": {
+    "icon": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "{dimensions.12}",
+        "$extensions": {
+          "com.figma.variableName": "size/icon/xs",
+          "com.figma.aliasData": {
+            "targetVariableName": "12",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{dimensions.16}",
+        "$extensions": {
+          "com.figma.variableName": "size/icon/sm",
+          "com.figma.aliasData": {
+            "targetVariableName": "16",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{dimensions.20}",
+        "$extensions": {
+          "com.figma.variableName": "size/icon/md",
+          "com.figma.aliasData": {
+            "targetVariableName": "20",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{dimensions.24}",
+        "$extensions": {
+          "com.figma.variableName": "size/icon/lg",
+          "com.figma.aliasData": {
+            "targetVariableName": "24",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{dimensions.32}",
+        "$extensions": {
+          "com.figma.variableName": "size/icon/xl",
+          "com.figma.aliasData": {
+            "targetVariableName": "32",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "{dimensions.40}",
+        "$extensions": {
+          "com.figma.variableName": "size/icon/2xl",
+          "com.figma.aliasData": {
+            "targetVariableName": "40",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "{dimensions.48}",
+        "$extensions": {
+          "com.figma.variableName": "size/icon/3xl",
+          "com.figma.aliasData": {
+            "targetVariableName": "48",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      }
+    },
+    "component": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "{dimensions.24}",
+        "$extensions": {
+          "com.figma.variableName": "size/component/sm",
+          "com.figma.aliasData": {
+            "targetVariableName": "24",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{dimensions.32}",
+        "$extensions": {
+          "com.figma.variableName": "size/component/md",
+          "com.figma.aliasData": {
+            "targetVariableName": "32",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{dimensions.40}",
+        "$extensions": {
+          "com.figma.variableName": "size/component/lg",
+          "com.figma.aliasData": {
+            "targetVariableName": "40",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{dimensions.48}",
+        "$extensions": {
+          "com.figma.variableName": "size/component/xl",
+          "com.figma.aliasData": {
+            "targetVariableName": "48",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "{dimensions.64}",
+        "$extensions": {
+          "com.figma.variableName": "size/component/2xl",
+          "com.figma.aliasData": {
+            "targetVariableName": "64",
+            "targetVariableSetName": "dimensions"
+          }
+        }
+      }
+    }
+  },
+  "screen": {
+    "mobile": {
+      "$type": "dimension",
+      "$value": {
+        "value": 390,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "screen/mobile"
+      }
+    },
+    "tablet": {
+      "$type": "dimension",
+      "$value": {
+        "value": 768,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "screen/tablet"
+      }
+    },
+    "desktop": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1440,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.variableName": "screen/desktop"
+      }
+    }
+  }
+}

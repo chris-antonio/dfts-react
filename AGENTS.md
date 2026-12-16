@@ -6,7 +6,7 @@ This repo is the DFTS design system as a React kit (`@chris-antonio/dfts-react`)
 
 - `components.json`: every component, its props, defaults and allowed values, plus its Figma node. Read this before using a component; never guess prop names.
 - `DFTS.md`: conventions, accessibility rules, anatomy and states per component, composition patterns, do's and don'ts.
-- `tokens/*.json`: the same tokens as W3C design-token JSON (one file per category, `theme-light`/`theme-dark`, `components-light`/`components-dark`), generated from `styles/tokens.css` with `npm run tokens` (a workflow also regenerates it on branches). Commit the result; `npm test` fails if it is out of date. Point token tools (for example Sistum) at this folder.
+- `tokens/`: the design tokens as W3C design-token JSON, exported from the Figma libraries with one file per variable collection and one file per mode. `tokens/foundations/` (Foundations library): `dimensions`, `typography`, `motion`, `brand-DFT`, `brand-DFT2`, `theme.DFT-light`, `theme.DFT-dark`, `theme.DFT2-light`, `theme.DFT2-dark`, `viewport.mobile`, `viewport.tablet`, `viewport.desktop`. `tokens/components/applied.json` (Components library): all applied tokens in one file. Aliases are kept (applied → theme/viewport → brand/dimensions). The files are generated from `figma/variables.snapshot.json` with `npm run tokens` (a workflow also regenerates them on branches); never edit them by hand. Point token tools (for example Sistum) at this folder.
 - `DFTS-tokens.md` and `styles/tokens.css`: every design token (CSS custom property) with light and dark values.
 - `llms.txt`: index of the above.
 - MCP server (`npx dfts-mcp`, see `mcp/`): query components, tokens and guidelines live.

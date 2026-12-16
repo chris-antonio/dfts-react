@@ -1,103 +1,96 @@
-// Generates the tokens/ folder (W3C design-token JSON, one file per category and theme)
-// from styles/tokens.css.  Usage: npm run tokens   |   npm run tokens -- --check
-import fs from "node:fs";// A workflow (.github/workflows/tokens.yml) also runs this on non-main branches.
-
+// Writes the tokens/ folder from the Figma variables snapshot (figma/variables.snapshot.json):
+// one W3C design-token JSON file per variable collection, and one per mode when a collection has several.
+//   tokens/foundations/   Foundations library: dimensions, motion, typography, brand-DFT, brand-DFT2,
+//                         theme.<mode> (4 modes), viewport.<mode> (3 modes)
+//   tokens/components/    Components library: applied.json
+// Usage: npm run tokens   |   npm run tokens -- --check
+import fs from "node:fs";
 import path from "node:path";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-const css = fs.readFileSync(path.join(root, "styles/tokens.css"), "utf8");
+const snap = JSON.parse(fs.readFileSync(path.join(root, "figma/variables.snapshot.json"), "utf8"));
 const check = process.argv.includes("--check");
 
-const SECTION_FILE = {
-  1: "color-primitives", 2: "theme-light", 3: "spacing", 4: "radius", 5: "border-width", 6: "typography",
-  7: "text-styles", 8: "sizes", 9: "breakpoints", 10: "effects", 11: "motion", 12: "components-light",
-};
+const dotted = (c, n) => `${c}.${n.split("/").join(".")}`;
+const byKey = new Map();
+for (const lib of Object.values(snap)) for (const v of lib.variables) byKey.set(`${v.c}|${v.n}`, v);
 
-// 1. parse blocks into { file, group, name, value }
-const rows = [];
-let block = null, section = 0, group = null;
-for (const raw of css.split("\n")) {
-  const line = raw.trim();
-  if (/^:root\s*\{/.test(line)) { block = "light"; continue; }
-  if (/^\[data-theme="dark"\]\s*\{/.test(line)) { block = "dark"; section = 0; group = null; continue; }
-  if (line === "}") { block = null; continue; }
-  if (!block) continue;
-  const c = line.match(/^\/\*\s*(.*?)\s*\*\/$/);
-  if (c) {
-    const s = c[1].match(/^-+\s*(\d+)\./);
-    if (s) { section = +s[1]; group = null; }
-    else if (!c[1].startsWith("--")) group = c[1].replace(/\s*\(.*$/, "");
-    continue;
+const typeOf = (v) => {
+  if (v.t === "COLOR") return "color";
+  if (v.t === "STRING") return "string";
+  const g = v.n.split("/")[0];
+  if (v.c === "motion") return g === "duration" || g === "delay" ? "duration" : "number";
+  if (v.c === "typography") return g === "font-weight" ? "fontWeight" : "dimension";
+  if (v.c === "dimensions" || v.c === "viewport") return "dimension";
+  return "number";
+};
+const typeOfRef = (v, mode, seen = 0) => {
+  const val = v.m[mode];
+  if (val && typeof val === "object" && val.alias && seen < 8) {
+    const t = byKey.get(`${val.col}|${val.alias}`);
+    return t ? typeOfRef(t, Object.keys(t.m).includes(mode) ? mode : Object.keys(t.m)[0], seen + 1) : undefined;
   }
-  const body = line.replace(/\/\*.*?\*\//g, "");
-  for (const decl of body.split(/;(?![^()]*\))/)) {
-    const m = decl.trim().match(/^(--[\w-]+)\s*:\s*(.+)$/);
-    if (!m) continue;
-    let file;
-    if (block === "dark") file = group === "Semantic" ? "theme-dark" : "components-dark";
-    else file = SECTION_FILE[section];
-    const g = group && group !== "Semantic" ? group : m[1].slice(2).split("-")[0];
-    rows.push({ file, group: g.toLowerCase().replace(/\s+/g, "-"), name: m[1], value: m[2].trim() });
+  return typeOf(v);
+};
+const value = (v, mode, type) => {
+  const val = v.m[mode];
+  if (val && typeof val === "object" && val.alias) return `{${dotted(val.col, val.alias)}}`;
+  if (type === "color") {
+    const h = String(val).replace("#", "");
+    const c = [0, 2, 4].map((i) => Math.round((parseInt(h.slice(i, i + 2), 16) / 255) * 1e4) / 1e4);
+    const alpha = h.length === 8 ? Math.round((parseInt(h.slice(6, 8), 16) / 255) * 1e4) / 1e4 : 1;
+    return { colorSpace: "srgb", components: c, alpha, hex: "#" + h.slice(0, 6).toUpperCase() };
   }
-}
-
-// 2. index and types
-const dark = new Set(["theme-dark", "components-dark"]);
-const keyOf = (r) => { const n = r.name.slice(2); return n.toLowerCase().startsWith(r.group + "-") ? n.slice(r.group.length + 1) : n; };
-const pathOf = (r) => `${r.group}.${keyOf(r)}`;
-const byName = new Map();
-for (const r of rows) if (!dark.has(r.file)) byName.set(r.name, r);
-const typeOf = (v, seen = 0) => {
-  const a = v.match(/^var\((--[\w-]+)\)$/);
-  if (a) { const t = byName.get(a[1]); return t && seen < 8 ? typeOf(t.value, seen + 1) : undefined; }
-  if (/^(#[0-9a-f]{3,8}|rgba?\(.*\))$/i.test(v)) return "color";
-  if (/^-?[\d.]+(px|rem|em)$/.test(v)) return "dimension";
-  if (/^-?[\d.]+$/.test(v)) return "number";
-  if (/\d+px.*(rgba?\(|#)/.test(v)) return "shadow";
-  if (/^\d+ms$|^[\d.]+s$/.test(v)) return "duration";
-  if (/cubic-bezier|ease/.test(v)) return "cubicBezier";
-  return undefined;
-};
-const refOf = (v) => {
-  const a = v.match(/^var\((--[\w-]+)\)$/);
-  if (!a) return v;
-  const t = byName.get(a[1]);
-  return t ? `{${pathOf(t)}}` : v;
+  if (type === "dimension") return { value: val, unit: "px" };
+  if (type === "duration") return { value: val, unit: "ms" };
+  return val;
 };
 
-// 3. write files
-const files = {};
-for (const r of rows) {
-  const f = (files[r.file] ??= {});
-  const g = (f[r.group] ??= {});
-  const tok = { $value: refOf(r.value) };
-  const t = typeOf(r.value);
-  if (t) tok.$type = t;
-  tok.$extensions = { css: { var: r.name } };
-  g[keyOf(r)] = tok;
-}
 const out = {};
-for (const [name, tree] of Object.entries(files)) {
-  const doc = { $description: `DFTS tokens: ${name}. Generated from styles/tokens.css by scripts/build-tokens.mjs. Do not edit by hand.`, ...tree };
-  if (name.endsWith("-dark")) doc.$extensions = { "com.figma.modeName": "Dark" };
-  if (name.endsWith("-light")) doc.$extensions = { "com.figma.modeName": "Light" };
-  out[`tokens/${name}.json`] = JSON.stringify(doc, null, 2) + "\n";
+for (const [libName, lib] of Object.entries(snap)) {
+  const dir = libName === "foundations" ? "tokens/foundations" : "tokens/components";
+  const cols = new Map();
+  for (const v of lib.variables) {
+    if (!cols.has(v.c)) cols.set(v.c, []);
+    cols.get(v.c).push(v);
+  }
+  for (const [col, vars] of cols) {
+    const modes = Object.keys(vars[0].m);
+    for (const mode of modes) {
+      const doc = { $extensions: { "com.figma.collectionName": col, "com.figma.modeName": mode, "com.figma.file": lib.file } };
+      for (const v of vars) {
+        const parts = v.n.split("/");
+        let node = doc;
+        for (const p of parts.slice(0, -1)) node = node[p] ??= {};
+        const type = typeOfRef(v, mode);
+        const val = v.m[mode];
+        node[parts.at(-1)] = {
+          $type: type,
+          $value: value(v, mode, type),
+          $extensions: { "com.figma.variableName": v.n, ...(val && val.alias ? { "com.figma.aliasData": { targetVariableName: val.alias, targetVariableSetName: val.col } } : {}) },
+        };
+      }
+      const file = modes.length === 1 && mode.toLowerCase() === "all" ? `${col}.json` : modes.length === 1 && mode === "Default" ? `${col.toLowerCase()}.json` : `${col}.${mode}.json`;
+      out[`${dir}/${file}`] = JSON.stringify(doc, null, 2) + "\n";
+    }
+  }
 }
-const count = Object.values(files).reduce((n, f) => n + Object.values(f).reduce((m, g) => m + Object.keys(g).length, 0), 0);
 
-const stale = fs.existsSync(path.join(root, "tokens"))
-  ? fs.readdirSync(path.join(root, "tokens")).filter((f) => f.endsWith(".json") && !out[`tokens/${f}`]) : [];
+const walk = (d) => fs.existsSync(path.join(root, d))
+  ? fs.readdirSync(path.join(root, d), { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(`${d}/${e.name}`) : e.name.endsWith(".json") ? [`${d}/${e.name}`] : [])
+  : [];
+const stale = walk("tokens").filter((f) => !out[f]);
+const count = Object.values(snap).reduce((n, l) => n + l.variables.length, 0);
 
 if (check) {
-  let bad = 0;
-  for (const f of stale) { console.error("stale file:", `tokens/${f}`); bad++; }
+  let bad = stale.length;
+  for (const f of stale) console.error("stale file:", f);
   for (const [p, text] of Object.entries(out))
     if (!fs.existsSync(path.join(root, p)) || fs.readFileSync(path.join(root, p), "utf8") !== text) { console.error("out of date:", p); bad++; }
   if (bad) { console.error("Run `npm run tokens` and commit tokens/."); process.exit(1); }
-  console.log(`tokens/ is up to date (${count} tokens)`);
+  console.log(`tokens/ is up to date (${Object.keys(out).length} files, ${count} variables)`);
 } else {
-  fs.mkdirSync(path.join(root, "tokens"), { recursive: true });
-  for (const f of stale) { fs.unlinkSync(path.join(root, "tokens", f)); console.log("removed tokens/" + f); }
-  for (const [p, text] of Object.entries(out)) { fs.writeFileSync(path.join(root, p), text); console.log("wrote", p); }
-  console.log(`${count} tokens in ${Object.keys(out).length} files`);
+  for (const f of stale) { fs.unlinkSync(path.join(root, f)); console.log("removed", f); }
+  for (const [p, text] of Object.entries(out)) { fs.mkdirSync(path.dirname(path.join(root, p)), { recursive: true }); fs.writeFileSync(path.join(root, p), text); console.log("wrote", p); }
+  console.log(`${count} variables in ${Object.keys(out).length} files`);
 }
