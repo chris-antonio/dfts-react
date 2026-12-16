@@ -9,7 +9,7 @@ const css = fs.readFileSync(path.join(root, "styles/tokens.css"), "utf8");
 const check = process.argv.includes("--check");
 
 const SECTION_FILE = {
-  1: "color-primitives", 2: "theme-light", 3: "spacing", 4: "radius", 5: "border-width", 6: "typography",
+  1: "color-primitives", "1a": "dimensions", 2: "theme-light", 3: "spacing", 4: "radius", 5: "border-width", 6: "typography",
   7: "text-styles", 8: "sizes", 9: "breakpoints", 10: "effects", 11: "motion", 12: "components-light",
 };
 
@@ -24,8 +24,8 @@ for (const raw of css.split("\n")) {
   if (!block) continue;
   const c = line.match(/^\/\*\s*(.*?)\s*\*\/$/);
   if (c) {
-    const s = c[1].match(/^-+\s*(\d+)\./);
-    if (s) { section = +s[1]; group = null; }
+    const s = c[1].match(/^-+\s*(\d+[a-z]?)\./);
+    if (s) { section = s[1]; group = null; }
     else if (!c[1].startsWith("--")) group = c[1].replace(/\s*\(.*$/, "");
     continue;
   }
