@@ -1,0 +1,29 @@
+/* Tokens that are not Figma variables: composite text styles, shadows and the focus ring.
+   Included verbatim by scripts/build-css.mjs. Text styles only reference typography variables. */
+  /* ---- Text Styles (composite, used via utility classes in demo.css) --- */
+  --text-display-lg-family:var(--font-family-primary); --text-display-lg-size:var(--font-size-64); --text-display-lg-line:var(--line-height-64); --text-display-lg-weight:var(--font-weight-bold); --text-display-lg-tracking:var(--letter-spacing-neg-2);
+  --text-display-md-family:var(--font-family-primary); --text-display-md-size:var(--font-size-56); --text-display-md-line:var(--line-height-56); --text-display-md-weight:var(--font-weight-semibold); --text-display-md-tracking:var(--letter-spacing-neg-2);
+  --text-display-sm-family:var(--font-family-primary); --text-display-sm-size:var(--font-size-48); --text-display-sm-line:var(--line-height-48); --text-display-sm-weight:var(--font-weight-semibold); --text-display-sm-tracking:var(--letter-spacing-neg-1);
+  --text-title-lg-family:var(--font-family-secondary); --text-title-lg-size:var(--font-size-40); --text-title-lg-line:var(--line-height-40); --text-title-lg-weight:var(--font-weight-semibold); --text-title-lg-tracking:var(--letter-spacing-neg-1);
+  --text-title-md-family:var(--font-family-secondary); --text-title-md-size:var(--font-size-32); --text-title-md-line:var(--line-height-32); --text-title-md-weight:var(--font-weight-semibold); --text-title-md-tracking:var(--letter-spacing-neg-1);
+  --text-title-sm-family:var(--font-family-secondary); --text-title-sm-size:var(--font-size-28); --text-title-sm-line:var(--line-height-28); --text-title-sm-weight:var(--font-weight-semibold); --text-title-sm-tracking:var(--letter-spacing-0);
+  --text-body-lg-family:var(--font-family-secondary); --text-body-lg-size:var(--font-size-18); --text-body-lg-line:var(--line-height-18); --text-body-lg-weight:var(--font-weight-regular); --text-body-lg-tracking:var(--letter-spacing-0);
+  --text-body-md-family:var(--font-family-secondary); --text-body-md-size:var(--font-size-16); --text-body-md-line:var(--line-height-16); --text-body-md-weight:var(--font-weight-regular); --text-body-md-tracking:var(--letter-spacing-0);
+  --text-body-sm-family:var(--font-family-secondary); --text-body-sm-size:var(--font-size-14); --text-body-sm-line:var(--line-height-14); --text-body-sm-weight:var(--font-weight-regular); --text-body-sm-tracking:var(--letter-spacing-0);
+  --text-label-lg-family:var(--font-family-secondary); --text-label-lg-size:var(--font-size-16); --text-label-lg-line:var(--line-height-16); --text-label-lg-weight:var(--font-weight-medium); --text-label-lg-tracking:var(--letter-spacing-0);
+  --text-label-md-family:var(--font-family-secondary); --text-label-md-size:var(--font-size-14); --text-label-md-line:var(--line-height-14); --text-label-md-weight:var(--font-weight-medium); --text-label-md-tracking:var(--letter-spacing-0);
+  --text-label-sm-family:var(--font-family-secondary); --text-label-sm-size:var(--font-size-12); --text-label-sm-line:var(--line-height-12); --text-label-sm-weight:var(--font-weight-medium); --text-label-sm-tracking:var(--letter-spacing-0);
+  --text-caption-lg-family:var(--font-family-secondary); --text-caption-lg-size:var(--font-size-13); --text-caption-lg-line:var(--line-height-13); --text-caption-lg-weight:var(--font-weight-regular); --text-caption-lg-tracking:var(--letter-spacing-0);
+  --text-caption-md-family:var(--font-family-secondary); --text-caption-md-size:var(--font-size-12); --text-caption-md-line:var(--line-height-12); --text-caption-md-weight:var(--font-weight-regular); --text-caption-md-tracking:var(--letter-spacing-0);
+  --text-caption-sm-family:var(--font-family-secondary); --text-caption-sm-size:var(--font-size-10); --text-caption-sm-line:var(--line-height-10); --text-caption-sm-weight:var(--font-weight-regular); --text-caption-sm-tracking:var(--letter-spacing-0);
+  --text-hero-lg-family:var(--font-family-primary); --text-hero-lg-size:var(--font-size-92); --text-hero-lg-line:var(--line-height-92); --text-hero-lg-weight:var(--font-weight-bold); --text-hero-lg-tracking:var(--letter-spacing-neg-4);
+  --text-hero-md-family:var(--font-family-primary); --text-hero-md-size:var(--font-size-80); --text-hero-md-line:var(--line-height-80); --text-hero-md-weight:var(--font-weight-bold); --text-hero-md-tracking:var(--letter-spacing-neg-4);
+  --text-hero-sm-family:var(--font-family-primary); --text-hero-sm-size:var(--font-size-72); --text-hero-sm-line:var(--line-height-72); --text-hero-sm-weight:var(--font-weight-bold); --text-hero-sm-tracking:var(--letter-spacing-neg-2);
+
+  /* ---- Effects & Shadows (kebab-cased per DFTS.md §2.4 convention) -------- */
+  --elevation-interactive-default:0px 1px 3px 0px rgba(0,0,0,0.16);
+  --elevation-interactive-hover:0px 3px 6px 0px rgba(0,0,0,0.16);
+  --elevation-interactive-overlay:0px 10px 20px 0px rgba(0,0,0,0.16);
+  --elevation-content-overlay:0px 14px 28px 0px rgba(0,0,0,0.16);
+  --elevation-content-style:0px 0px 38px 0px rgba(0,0,0,0.16);
+  --focus-ring:0px 0px 0px 4px #0000ff, 0px 0px 0px 2px #f5f7f7;
